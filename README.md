@@ -63,25 +63,6 @@ public class ErikBautista extends Developer {
 ![IntelliJ IDEA](https://img.shields.io/badge/IntelliJ_IDEA-%23000000.svg?style=for-the-badge&logo=intellij-idea&logoColor=white)
 ![Maven](https://img.shields.io/badge/Maven-%23C71A36.svg?style=for-the-badge&logo=apache-maven&logoColor=white)
 
----
-
-## 📊 Estadísticas de GitHub
-
-<div align="center">
-
-<img height="180em" src="https://github-readme-stats.vercel.app/api?username=ErikYulliamBautista&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true"/>
-<img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ErikYulliamBautista&layout=compact&langs_count=7&theme=tokyonight"/>
-
-</div>
-
-<div align="center">
-
-[![GitHub Streak](https://streak-stats.demolab.com?user=ErikYulliamBautista&theme=tokyonight&hide_border=false)](https://git.io/streak-stats)
-
-</div>
-
----
-
 ## 🚀 Proyectos Destacados
 
 > *Próximamente se agregarán proyectos aquí. ¡En construcción!* 🔨
@@ -98,7 +79,7 @@ public class ErikBautista extends Developer {
 
 <div align="center">
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/tu-perfil)
+[![Workana](https://img.shields.io/badge/Workana-%2300C4A7.svg?style=for-the-badge&logo=workana&logoColor=white)](https://www.workana.com/freelancer/ab6d92c55e161888c0acaa9638f4bc4e)
 [![Gmail](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:tu-correo@gmail.com)
 [![GitHub](https://img.shields.io/badge/GitHub-%23121011.svg?style=for-the-badge&logo=github&logoColor=white)](https://github.com/ErikYulliamBautista)
 
@@ -110,6 +91,6 @@ public class ErikBautista extends Developer {
 
 ![Visitor Count](https://komarev.com/ghpvc/?username=ErikYulliamBautista&color=00d9ff&style=flat-square&label=Visitas+al+perfil)
 
-*"El código limpio no se escribe siguiendo un conjunto de reglas. Lo escribes pensando en el lector."*
+
 
 </div>
